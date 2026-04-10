@@ -273,8 +273,9 @@ section { padding: 100px 80px; }
 .cta-band {
   background: var(--green-dark);
   padding: 80px;
-  display: flex; align-items: center; justify-content: space-between;
-  gap: 40px; flex-wrap: wrap;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center;
+  gap: 40px;
   border-top: 3px solid var(--yellow);
   border-bottom: 3px solid var(--yellow);
 }
@@ -285,7 +286,7 @@ section { padding: 100px 80px; }
   line-height: 1.05; color: var(--white);
 }
 .cta-band h2 span { color: var(--yellow); }
-.cta-right { display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
+.cta-right { display: flex; flex-direction: column; gap: 16px; align-items: center; }
 .cta-phone {
   font-family: 'Barlow Condensed', sans-serif;
   font-size: 48px; font-weight: 900;
