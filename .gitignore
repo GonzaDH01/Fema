@@ -1,0 +1,5 @@
+*.bak
+*.bak.html
+fema-landing-final.html
+extract_images.js
+# Ignoring backups and original monolithic files
